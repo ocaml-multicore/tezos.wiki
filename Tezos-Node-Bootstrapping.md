@@ -5,7 +5,7 @@ rm -rf ~/.tezos-node
 ./tezos-node identity generate
 ./tezos-node config init --network granadanet # Test network
 wget https://granadanet.xtz-shots.io/tezos-granadanet-641260.full # download snapshot
-./tezos-node snapshot import ~/ocaml/snapshot/tezos-granadanet-641260.full
+./tezos-node snapshot import ./tezos-granadanet-641260.full
 ```
 
 ### Bootstrap - Normal mode
